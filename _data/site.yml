@@ -56,5 +56,9 @@ join_url:     "https://www.strideevents.com/club-memberships/wyoming-weapons-col
 facebook:     "https://www.facebook.com/p/Wyoming-Weapons-Collectors-Association-WWCA-61576531526837/"
 issuu:        "https://issuu.com/wyomingweaponscollectors"
 
+# --- the "Built by" credit in the footer ----------------------------------
+# TODO: switch to https://jonesuncommon.com once that domain is live.
+built_by_url: "https://jones-uncommon-site.bcreates440.workers.dev"
+
 # --- the picture used when a link is shared on Facebook etc. --------------
 share_image:  "images/poster-2027.jpg"
